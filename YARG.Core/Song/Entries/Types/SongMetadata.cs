@@ -83,6 +83,7 @@ namespace YARG.Core.Song
             SongLength = 0,
             SongOffset = 0,
             SongRating = SongRating.Unspecified,
+            RatingNotes = string.Empty,
             Preview = (-1, -1),
             Video = (0, -1),
             VocalScrollSpeedScalingFactor = null,
@@ -104,6 +105,7 @@ namespace YARG.Core.Song
         public long SongLength;
         public long SongOffset;
         public SongRating SongRating;
+        public string RatingNotes;
 
         public (long Start, long End) Preview;
         public (long Start, long End) Video;
@@ -449,6 +451,11 @@ namespace YARG.Core.Song
             if (modifiers.Extract("rating", out uint songRating))
             {
                 metadata.SongRating = RatingHelper.ParseSongRating(songRating);
+            }
+
+            if (modifiers.Extract("ratingnotes", out string ratingNotes))
+            {
+                metadata.RatingNotes = ratingNotes;
             }
 
             if (modifiers.Extract("song_length", out long songLength))

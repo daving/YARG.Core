@@ -141,6 +141,7 @@ namespace YARG.Core.IO.Ini
                 { "pro_drums",                            new("pro_drums", ModifierType.Bool) },
 
                 { "rating",                               new("rating", ModifierType.UInt32) },
+                { "ratingnotes",                          new("ratingnotes", ModifierType.String) },
                 { "real_bass_22_tuning",                  new("real_bass_22_tuning", ModifierType.UInt32) },
                 { "real_bass_tuning",                     new("real_bass_tuning", ModifierType.UInt32) },
                 { "real_guitar_22_tuning",                new("real_guitar_22_tuning", ModifierType.UInt32) },
